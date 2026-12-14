@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Atividades</title>
+  <link rel="stylesheet" href="CSS/estilo.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <h1>Painel de Atividades</h1>
+    <p>Planeje, execute e finalize suas tarefas</p>
+  </header>
+
+  <main class="conteudo">
+    <div class="topo">
+      <section class="caixa">
+        <h2 id="tituloFormulario">Nova atividade</h2>
+        <form id="formularioAtividade" novalidate>
+          <label>Nome
+            <input type="text" id="campoNome">
+          </label>
+          <label>Data limite
+            <input type="date" id="campoData">
+          </label>
+          <label class="largo">Detalhes
+            <input type="text" id="campoDetalhes">
+          </label>
+          <label>Nível de prioridade
+            <select id="campoNivel">
+              <option value="">Escolha</option>
+              <option value="baixa">Baixa</option>
+              <option value="media">Média</option>
+              <option value="alta">Alta</option>
+            </select>
+          </label>
+          <button type="submit" id="botaoEnviar">Adicionar atividade</button>
+          <p class="aviso largo" id="mensagemAviso"></p>
+        </form>
+      </section>
+
+      <section class="caixa">
+        <h2>Resumo geral</h2>
+        <div class="area-grafico">
+          <canvas id="canvasDistribuicao"></canvas>
+        </div>
+      </section>
+    </div>
+
+    <section class="quadro" id="quadro"></section>
+  </main>
+
+  <script src="JS/chart.umd.js"></script>
+  <script src="JS/logica.js"></script>
+</body>
+</html>
